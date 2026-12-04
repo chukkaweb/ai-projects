@@ -1,0 +1,25 @@
+body{
+  background-color: #6b6375;
+}
+
+.app {
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+.status-card {
+  margin-top: 32px;
+  padding: 24px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+.success {
+  color: green;
+}
+
+.error {
+  color: red;
+}
