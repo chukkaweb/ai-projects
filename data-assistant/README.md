@@ -1,6 +1,4 @@
 # Note
-To maintain the all ai projects in one repository .i have removed .env and .gitigore files as git guidelines
-
 # 🚀 AI-Powered Synthetic Data Generator & Talk to Your Data
 
 Generate realistic synthetic data from SQL schemas and query it using natural language with Google Gemini on Vertex AI.
